@@ -14,3 +14,4 @@ Format:
 
 ## 2026-05-14
 - INIT: wiki scaffolded (schema, slash commands, index, log)
+- INGEST: raw/Efficient Guided Generation for Large Language Models.pdf → [[summaries/2026-05-14-efficient-guided-generation]]; created [[concepts/guided-generation]], [[concepts/logit-masking]], [[concepts/fsm-decoding]], [[tools/outlines]], [[tools/guidance]]
